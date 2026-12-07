@@ -1,0 +1,28 @@
+
+{% extends 'myapp/base.html' %}
+
+{% block content %}
+
+<h2>Student Details</h2>
+
+<p><b>Roll Number:</b> {{ student.roll_number }}</p>
+
+<p><b>Name:</b> {{ student.name }}</p>
+
+<p><b>Email:</b> {{ student.email }}</p>
+
+<p><b>Phone:</b> {{ student.phone }}</p>
+
+<p><b>Date of Birth:</b> {{ student.date_of_birth }}</p>
+
+<p><b>Address:</b> {{ student.address }}</p><br><br>
+
+<a href="{% url 'update_student' student.id %}">
+    <button>Edit Student</button>
+</a>
+
+<a href="{% url 'student_list' %}">
+    <button>Back</button>
+</a>
+
+{% endblock %}
