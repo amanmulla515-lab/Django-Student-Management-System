@@ -1,6 +1,0 @@
-Django
-psycopg[binary]
-python-dotenv
-
-# Run the Project 
-# py manage.py runserver
